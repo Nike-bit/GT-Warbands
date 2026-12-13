@@ -48,6 +48,8 @@
   "GTWARBANDS.Notification.MultiAttackFailed": "无法完成所选攻击。",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "单个NPC遭遇战缩放",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "在不改变普通暗影深渊生命值的情况下，为普通NPC攻击应用状态配置。",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "遭遇战战团等级提升",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "NPC 成为遭遇战战团时增加的等级数。设为 0 可保留原等级。下次启用时生效。",
   "GTWARBANDS.Skirmish.AttackConfiguration": "遭遇战攻击配置",
   "GTWARBANDS.Skirmish.NumAttacks": "攻击次数",
   "GTWARBANDS.Skirmish.DamageFormula": "伤害公式",

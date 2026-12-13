@@ -26,6 +26,7 @@ function applyVisibility(root) {
   const masterEnabled = master?.checked ?? Boolean(game.settings.get(MODULE_ID, "enableSkirmishNpcSupport"));
   const singleEnabled = single?.checked ?? Boolean(game.settings.get(MODULE_ID, "enhancedNpcAttackSheets"));
   setVisible(groupForMenu(root, "skirmishRulesMenu"), masterEnabled);
+  setVisible(groupForSetting(root, "skirmishLevelIncrease"), masterEnabled);
   setVisible(groupForSetting(root, "enhancedNpcAttackSheets"), masterEnabled);
   setVisible(groupForMenu(root, "singleNpcSkirmishRulesMenu"), masterEnabled && singleEnabled);
 }

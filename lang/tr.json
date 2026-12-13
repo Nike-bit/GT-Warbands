@@ -48,6 +48,8 @@
   "GTWARBANDS.Notification.MultiAttackFailed": "Seçilen saldırılar tamamlanamadı.",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Tek NPC Aktörleri için Çatışma Ölçeklendirmesi",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Normal Shadowdark CP'sini değiştirmeden sıradan NPC saldırılarına Durum profilleri uygular.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Çatışma Savaş Birliği Seviye Artışı",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Bir NPC, Çatışma Savaş Birliğine dönüştüğünde eklenen seviye sayısı. Seviyeyi korumak için 0 girin. Bir sonraki etkinleştirmede uygulanır.",
   "GTWARBANDS.Skirmish.AttackConfiguration": "Çatışma Saldırısı Yapılandırması",
   "GTWARBANDS.Skirmish.NumAttacks": "Saldırı Sayısı",
   "GTWARBANDS.Skirmish.DamageFormula": "Hasar Formülü",

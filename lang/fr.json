@@ -29,6 +29,8 @@
   "GTWARBANDS.Skirmish.Damage": "Dégâts",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Mise à l'échelle Escarmouche pour PNJ individuels",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Applique des profils d'État aux attaques des PNJ ordinaires sans modifier leurs PV Shadowdark ni les convertir en bandes complètes.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Augmentation de niveau des bandes d’escarmouche",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Niveaux ajoutés lorsqu’un PNJ devient une bande d’escarmouche. Saisissez 0 pour conserver son niveau. S’applique à la prochaine activation.",
   "GTWARBANDS.SkirmishRules.Title": "Règles d’escarmouche",
   "GTWARBANDS.SkirmishRules.Configure": "Configurer les règles d’escarmouche",
   "GTWARBANDS.SkirmishRules.Hint": "Configure les modificateurs d’État mondiaux utilisés par les attaques automatiques d’escarmouche.",

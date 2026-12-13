@@ -29,6 +29,8 @@
   "GTWARBANDS.Skirmish.Damage": "Daño",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Escalado de Escaramuza para PNJ individuales",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Aplica perfiles de Condición a ataques de PNJ normales sin cambiar sus PG de Shadowdark ni convertirlos en Bandas completas.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Aumento de nivel de las bandas de escaramuza",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Niveles que gana un PNJ al convertirse en banda de escaramuza. Usa 0 para mantener su nivel. Se aplica en la próxima activación.",
   "GTWARBANDS.SkirmishRules.Title": "Reglas de escaramuza",
   "GTWARBANDS.SkirmishRules.Configure": "Configurar reglas de escaramuza",
   "GTWARBANDS.SkirmishRules.Hint": "Configura los modificadores de Condición globales usados por los ataques automáticos de escaramuza.",

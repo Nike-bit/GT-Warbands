@@ -29,6 +29,8 @@
   "GTWARBANDS.Skirmish.Damage": "Βλάβη",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Κλίμαξ Ἀκροβολισμοῦ ἑνὸς NPC",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Τύπους Καταστάσεως ταῖς προσβολαῖς NPC προσάπτει, τὰ συνήθη HP μὴ μεταβάλλων.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Αὔξησις βαθμοῦ στρατεύματος ἀκροβολισμοῦ",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Βαθμοὶ προστιθέμενοι ὅταν NPC στράτευμα ἀκροβολισμοῦ γένηται. Τὸ 0 τὸν βαθμὸν φυλάσσει. Ἰσχύει ἀπὸ τῆς ἑπομένης ἐνεργοποιήσεως.",
   "GTWARBANDS.SkirmishRules.Title": "Κανόνες Ἀκροβολισμοῦ",
   "GTWARBANDS.SkirmishRules.Configure": "Διαρρύθμισις Κανόνων Ἀκροβολισμοῦ",
   "GTWARBANDS.SkirmishRules.Hint": "Τὰς κοινὰς μεταβολὰς καταστάσεως τῶν αὐτομάτων προσβολῶν διαρρυθμίζει.",

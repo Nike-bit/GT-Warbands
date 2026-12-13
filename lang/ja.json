@@ -48,6 +48,8 @@
   "GTWARBANDS.Notification.MultiAttackFailed": "選択した攻撃を完了できませんでした。",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "単体NPC用スカーミッシュ・スケーリング",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "通常のHPを変更せず、通常NPCの攻撃にコンディション・プロフィールを適用します。",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "スカーミッシュ戦団のレベル上昇",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "NPCがスカーミッシュ戦団になったときに加算するレベルです。0にすると現在のレベルを維持します。次回の有効化から適用されます。",
   "GTWARBANDS.Skirmish.AttackConfiguration": "スカーミッシュ攻撃設定",
   "GTWARBANDS.Skirmish.NumAttacks": "攻撃回数",
   "GTWARBANDS.Skirmish.DamageFormula": "ダメージ式",

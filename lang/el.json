@@ -29,6 +29,8 @@
   "GTWARBANDS.Skirmish.Damage": "Ζημιά",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Κλιμάκωση Αψιμαχίας για μεμονωμένους NPC",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Εφαρμόζει προφίλ Κατάστασης στις επιθέσεις κοινών NPC χωρίς αλλαγή των κανονικών HP ή μετατροπή σε πλήρη Ομάδα Αψιμαχίας.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Αύξηση επιπέδου για Ομάδες Αψιμαχίας",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Πόσα επίπεδα αποκτά ένας NPC όταν γίνεται Ομάδα Αψιμαχίας. Με 0 διατηρεί το επίπεδό του. Ισχύει από την επόμενη ενεργοποίηση.",
   "GTWARBANDS.SkirmishRules.Title": "Κανόνες Αψιμαχίας",
   "GTWARBANDS.SkirmishRules.Configure": "Ρύθμιση Κανόνων Αψιμαχίας",
   "GTWARBANDS.SkirmishRules.Hint": "Ρυθμίζει τους καθολικούς τροποποιητές Κατάστασης για τις αυτόματες επιθέσεις Αψιμαχίας.",

@@ -203,6 +203,10 @@ function refreshRegisteredLabels() {
     name: localize("GTWARBANDS.Settings.EnableSkirmishNpcSupport"),
     hint: localize("GTWARBANDS.Settings.EnableSkirmishNpcSupportHint")
   });
+  updateRegistryEntry(game.settings.settings, "skirmishLevelIncrease", {
+    name: localize("GTWARBANDS.Settings.SkirmishLevelIncrease"),
+    hint: localize("GTWARBANDS.Settings.SkirmishLevelIncreaseHint")
+  });
   updateRegistryEntry(game.settings.settings, "enhancedNpcAttackSheets", {
     name: localize("GTWARBANDS.Settings.EnhancedNpcAttackSheets"),
     hint: localize("GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint")

@@ -29,6 +29,8 @@
   "GTWARBANDS.Skirmish.Damage": "Damage",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Skirmish Scaling for Single NPC Actors",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Applies Condition profiles to ordinary NPC attacks without changing their normal Shadowdark HP or making them full Skirmish Warbands.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Skirmish Warband Level Increase",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Levels added when an NPC becomes a Skirmish Warband. Set to 0 to keep its level. Applies the next time a Warband is enabled.",
   "GTWARBANDS.SkirmishRules.Title": "Skirmish Rules",
   "GTWARBANDS.SkirmishRules.Configure": "Configure Skirmish Rules",
   "GTWARBANDS.SkirmishRules.Hint": "Configure the world-wide Condition modifiers used by automatic Skirmish attacks.",

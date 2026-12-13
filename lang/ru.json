@@ -48,6 +48,8 @@
   "GTWARBANDS.Notification.MultiAttackFailed": "Не удалось выполнить выбранные атаки.",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Масштабирование Схватки для отдельных NPC",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Применяет профили Состояния к атакам обычных NPC без изменения обычных ОЗ и без превращения в полноценный отряд.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Повышение уровня отряда для схватки",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "На сколько уровней повышается НИП при превращении в отряд для схватки. Укажите 0, чтобы сохранить уровень. Применяется при следующем включении.",
   "GTWARBANDS.Skirmish.AttackConfiguration": "Настройка атаки для схватки",
   "GTWARBANDS.Skirmish.NumAttacks": "Количество атак",
   "GTWARBANDS.Skirmish.DamageFormula": "Формула урона",

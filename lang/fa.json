@@ -29,6 +29,8 @@
   "GTWARBANDS.Skirmish.Damage": "آسیب",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "مقیاس زد و خورد برای NPC تکی",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "بدون تغییر HP عادی، نمایه‌های وضعیت را بر حملات NPCهای عادی اعمال می‌کند.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "افزایش سطح گروه جنگی درگیری",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "تعداد سطح‌هایی که هنگام تبدیل یک NPC به گروه جنگی درگیری به آن افزوده می‌شود. برای حفظ سطح، ۰ را وارد کنید. از فعال‌سازی بعدی اعمال می‌شود.",
   "GTWARBANDS.SkirmishRules.Title": "قوانین درگیری",
   "GTWARBANDS.SkirmishRules.Configure": "پیکربندی قوانین درگیری",
   "GTWARBANDS.SkirmishRules.Hint": "تعدیل‌گرهای وضعیت سراسری برای حمله‌های خودکار درگیری را تنظیم می‌کند.",

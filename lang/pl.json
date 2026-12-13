@@ -48,6 +48,8 @@
   "GTWARBANDS.Notification.MultiAttackFailed": "Nie udało się wykonać wybranych ataków.",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Skalowanie Potyczki dla pojedynczych BN",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Stosuje profile Stanu do ataków zwykłych BN bez zmiany ich normalnych PW ani przekształcania ich w pełne Grupy.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Wzrost poziomu oddziału potyczkowego",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Liczba poziomów dodawanych, gdy BN staje się oddziałem potyczkowym. Ustaw 0, aby zachować poziom. Zmiana działa przy następnym włączeniu.",
   "GTWARBANDS.Skirmish.AttackConfiguration": "Konfiguracja ataku potyczkowego",
   "GTWARBANDS.Skirmish.NumAttacks": "Liczba ataków",
   "GTWARBANDS.Skirmish.DamageFormula": "Formuła obrażeń",

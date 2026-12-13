@@ -48,6 +48,8 @@
   "GTWARBANDS.Notification.MultiAttackFailed": "Não foi possível concluir os ataques selecionados.",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Escalonamento de Escaramuça para NPCs individuais",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Aplica perfis de Condição a ataques de NPCs comuns sem mudar seus PV normais ou torná-los Bandos completos.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Aumento de nível dos bandos de escaramuça",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Níveis adicionados quando um NPC se torna um bando de escaramuça. Use 0 para manter seu nível. Aplica-se na próxima ativação.",
   "GTWARBANDS.Skirmish.AttackConfiguration": "Configuração de Ataque de Escaramuça",
   "GTWARBANDS.Skirmish.NumAttacks": "Número de Ataques",
   "GTWARBANDS.Skirmish.DamageFormula": "Fórmula de Dano",

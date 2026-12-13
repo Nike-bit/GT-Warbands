@@ -29,6 +29,8 @@
   "GTWARBANDS.Skirmish.Damage": "Schaden",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Scharmützelskalierung für einzelne NSC-Akteure",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Wendet Zustandsprofile auf gewöhnliche NSC-Angriffe an, ohne ihre normalen Shadowdark-TP zu ändern oder sie in vollständige Scharmützel-Kriegsverbände umzuwandeln.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Stufenbonus für Scharmützel-Kriegsverbände",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Um diesen Wert steigt die Stufe eines NSC beim Wechsel zum Scharmützel-Kriegsverband. Bei 0 bleibt die Stufe gleich. Gilt ab der nächsten Aktivierung.",
   "GTWARBANDS.SkirmishRules.Title": "Scharmützelregeln",
   "GTWARBANDS.SkirmishRules.Configure": "Scharmützelregeln konfigurieren",
   "GTWARBANDS.SkirmishRules.Hint": "Konfiguriert die weltweiten Zustandsmodifikatoren für automatische Scharmützelangriffe.",

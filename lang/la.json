@@ -48,6 +48,8 @@
   "GTWARBANDS.Notification.MultiAttackFailed": "Impetus selecti perfici non potuerunt.",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Gradatio Velitationis pro singulis personis",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Status formas impetibus personarum ordinariarum applicat sine PV communibus mutandis.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Augmentum gradus cohortis velitatoriae",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Gradus additi cum persona non lusoria cohors velitatoria fit. Valore 0 gradus manet. In proxima activatione adhibetur.",
   "GTWARBANDS.Skirmish.AttackConfiguration": "Configuratio Impetus Velitatorii",
   "GTWARBANDS.Skirmish.NumAttacks": "Numerus Impetuum",
   "GTWARBANDS.Skirmish.DamageFormula": "Formula Damni",

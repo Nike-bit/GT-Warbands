@@ -29,6 +29,8 @@
   "GTWARBANDS.Skirmish.Damage": "Danni",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheets": "Scalatura Schermaglia per singoli PNG",
   "GTWARBANDS.Settings.EnhancedNpcAttackSheetsHint": "Applica profili di Condizione agli attacchi dei PNG normali senza cambiarne i PF Shadowdark o trasformarli in Bande complete.",
+  "GTWARBANDS.Settings.SkirmishLevelIncrease": "Aumento di livello delle bande da schermaglia",
+  "GTWARBANDS.Settings.SkirmishLevelIncreaseHint": "Livelli aggiunti quando un PNG diventa una banda da schermaglia. Imposta 0 per mantenere il suo livello. Si applica alla prossima attivazione.",
   "GTWARBANDS.SkirmishRules.Title": "Regole di schermaglia",
   "GTWARBANDS.SkirmishRules.Configure": "Configura regole di schermaglia",
   "GTWARBANDS.SkirmishRules.Hint": "Configura i modificatori di Condizione mondiali usati dagli attacchi automatici di schermaglia.",

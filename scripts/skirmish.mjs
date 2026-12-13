@@ -24,7 +24,9 @@ const SHADOWDARK_SYSTEM_ID = "shadowdark";
 const SHADOWDARK_NPC_TYPE = "NPC";
 const SHADOWDARK_NPC_ATTACK_TYPE = "NPC Attack";
 const SKIRMISH_SETTING = "enableSkirmishNpcSupport";
+const SKIRMISH_LEVEL_SETTING = "skirmishLevelIncrease";
 const SKIRMISH_FLAG = "isSkirmishWarband";
+const SKIRMISH_BASE_LEVEL_FLAG = "skirmishBaseLevel";
 const CONDITION_OVERRIDE_FLAG = "conditionOverride";
 const SKIRMISH_PROFILES_FLAG = "skirmishProfiles";
 const SKIRMISH_ATTACK_OVERRIDES_FLAG = "skirmishAttackOverrides";
@@ -77,6 +79,10 @@ function isShadowdarkNpcAttack(item) {
   return game.system.id === SHADOWDARK_SYSTEM_ID && item?.type === SHADOWDARK_NPC_ATTACK_TYPE;
 }
 
+function isScalableNpcAttack(item) {
+  return isShadowdarkNpcAttack(item) && item.system?.attackType !== "special";
+}
+
 function skirmishModeEnabled() {
   try { return Boolean(game.settings.get(MODULE_ID, SKIRMISH_SETTING)); }
   catch (_error) { return false; }
@@ -97,6 +103,31 @@ function getNpcSkirmishMode(actor) {
   if (getSkirmishActorOverride(actor) === true) return "full";
   return singleNpcScalingEnabled() ? "single" : "none";
 }
+
+async function setSkirmishWarband(actor, active) {
+  if (!isShadowdarkNpc(actor) || !skirmishModeEnabled() || !actor.isOwner) return;
+  if (active === (getSkirmishActorOverride(actor) === true)) return;
+
+  const flagPath = `flags.${MODULE_ID}`;
+  const updates = { [`${flagPath}.${SKIRMISH_FLAG}`]: active };
+  if (active) {
+    // Read the stored level so an Active Effect is never baked into the NPC.
+    const level = actor.system.toObject().level.value;
+    const setting = Math.trunc(game.settings.get(MODULE_ID, SKIRMISH_LEVEL_SETTING) ?? 1);
+    const increase = Number.isSafeInteger(setting) ? Math.max(0, setting) : 1;
+    updates["system.level.value"] = level + increase;
+    updates[`${flagPath}.${SKIRMISH_BASE_LEVEL_FLAG}`] = level;
+  } else {
+    const level = actor.getFlag(MODULE_ID, SKIRMISH_BASE_LEVEL_FLAG);
+    // NPCs enabled before the level setting was introduced have no snapshot.
+    if (Number.isInteger(level) && level >= 0) {
+      updates["system.level.value"] = level;
+      updates[`${flagPath}.-=${SKIRMISH_BASE_LEVEL_FLAG}`] = null;
+    }
+  }
+  await actor.update(updates);
+}
+
 function mayEdit(sheet, document) { return Boolean(sheet?.isEditable && document?.isOwner); }
 
 function deriveAutomaticCondition(actor) {
@@ -266,7 +297,9 @@ function applyResolvedOverride(effective, override) {
 
 function deriveEffectiveAttack(item, condition = getActiveCondition(item?.parent), mode = getNpcSkirmishMode(item?.parent)) {
   const base = nativeAttackProfile(item);
-  if (!COMBAT_CONDITIONS.includes(condition)) return { ...base, condition, base, damageTransformed: false, legacy: false };
+  if (mode === "none" || !isScalableNpcAttack(item) || !COMBAT_CONDITIONS.includes(condition)) {
+    return { ...base, condition, base, damageTransformed: false, legacy: false };
+  }
   const profile = getConditionProfile(item, condition, mode);
   const override = getResolvedOverride(item, condition, mode);
   if (profile.mode === "legacy") {
@@ -316,7 +349,7 @@ function resolveUuidSync(uuid) {
 function resolveConfigAttack(config) {
   const item = resolveUuidSync(config?.itemUuid);
   const actor = item?.parent;
-  if (!isShadowdarkNpcAttack(item) || !isShadowdarkNpc(actor)) return null;
+  if (!isScalableNpcAttack(item) || !isShadowdarkNpc(actor)) return null;
   const mode = getNpcSkirmishMode(actor);
   if (mode === "none") return null;
   const condition = getActiveCondition(actor);
@@ -388,16 +421,17 @@ function injectSkirmishToggle(sheet, root, actor) {
     button.addEventListener("click", async event => {
       event.preventDefault();
       event.stopPropagation();
+      if (button.classList.contains("is-pending")) return;
       button.classList.add("is-pending");
       try {
-        await actor.setFlag(MODULE_ID, SKIRMISH_FLAG, !active);
+        await setSkirmishWarband(actor, !active);
         rerenderOpenSkirmishSheets(actor);
       }
       catch (error) {
-        button.classList.remove("is-pending");
         ui.notifications.error(L("GTWARBANDS.Notification.SkirmishFlagUpdateFailed"));
-        console.error(`${MODULE_ID} | Failed to update Skirmish Warband flag.`, error);
+        console.error(`${MODULE_ID} | Failed to update Skirmish Warband state.`, error);
       }
+      finally { button.classList.remove("is-pending"); }
     });
   }
   dice?.insertAdjacentElement("afterend", button);
@@ -462,7 +496,7 @@ async function updateEffectiveAttackDisplays(root, actor) {
   const condition = getActiveCondition(actor);
   for (const row of root.querySelectorAll(".item.attack[data-item-id]")) {
     const item = actor.items.get(row.dataset.itemId);
-    if (!isShadowdarkNpcAttack(item)) continue;
+    if (!isScalableNpcAttack(item)) continue;
     const existingLink = row.querySelector('[data-action="item-attack"]');
     const container = document.createElement("div");
     container.innerHTML = await renderEffectiveAttackDisplay(item, deriveEffectiveAttack(item, condition, mode));
@@ -543,7 +577,7 @@ async function clearResolvedOverrideField(item, condition, field, mode = getNpcS
 
 function shouldUseEnhancedNpcAttackSheet(item) {
   const actor = item?.parent;
-  if (!isShadowdarkNpcAttack(item) || !isShadowdarkNpc(actor)) return false;
+  if (!isScalableNpcAttack(item) || !isShadowdarkNpc(actor)) return false;
   return getNpcSkirmishMode(actor) !== "none";
 }
 
@@ -800,6 +834,15 @@ export function registerSkirmishSettings() {
     default: false,
     onChange: () => rerenderOpenSkirmishSheets()
   });
+  game.settings.register(MODULE_ID, SKIRMISH_LEVEL_SETTING, {
+    name: L("GTWARBANDS.Settings.SkirmishLevelIncrease"),
+    hint: L("GTWARBANDS.Settings.SkirmishLevelIncreaseHint"),
+    scope: "world",
+    config: true,
+    type: Number,
+    range: { min: 0, step: 1 },
+    default: 1
+  });
   registerSkirmishRuleSettings();
 }
 
@@ -816,6 +859,7 @@ export const skirmishTestApi = Object.freeze({
   getSkirmishActorOverride,
   isSkirmishWarband,
   getNpcSkirmishMode,
+  setSkirmishWarband,
   deriveAutomaticCondition,
   parseSimpleDamage,
   transformDamageFormula,
